@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA288C5-9E92-4181-BAFA-C588D68AB37B}|ConsoleAppPractice\\LibraryApp.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\consoleapppractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA288C5-9E92-4181-BAFA-C588D68AB37B}|ConsoleAppPractice\\LibraryApp.csproj|solutionrelative:consoleapppractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\services\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|solutionrelative:services\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\services\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|solutionrelative:services\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\services\\services\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|solutionrelative:services\\services\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\services\\services\\interfaces\\ilibraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F03AEA-48AC-4B89-8345-88F8D789BD95}|Services\\Service.csproj|solutionrelative:services\\services\\interfaces\\ilibraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\domain\\models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|solutionrelative:domain\\models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\repository\\repositories\\implementations\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\implementations\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\repository\\repositories\\libraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\libraryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\repository\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|solutionrelative:repository\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\repository\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B701-E0A7-4C38-B62F-3D8E22343643}|Repository\\Repository.csproj|solutionrelative:repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\domain\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|solutionrelative:domain\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9314BC3-4FB6-4AD1-94E7-8BC2512646B6}|Domain\\Domain.csproj|solutionrelative:domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA288C5-9E92-4181-BAFA-C588D68AB37B}|ConsoleAppPractice\\LibraryApp.csproj|c:\\users\\user\\desktop\\c#\\console app practice\\consoleapppractice\\consoleapppractice\\libraryapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CDA288C5-9E92-4181-BAFA-C588D68AB37B}|ConsoleAppPractice\\LibraryApp.csproj|solutionrelative:consoleapppractice\\libraryapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Service.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Service.csproj",
+              "RelativeDocumentMoniker": "Services\\Service.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Service.csproj",
+              "RelativeToolTip": "Services\\Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T13:39:54.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ILibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Services\\Interfaces\\ILibraryService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfaces\\ILibraryService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Services\\Interfaces\\ILibraryService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfaces\\ILibraryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:39:52.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Repository\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Repository\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:26:59.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Repositories\\Implementations\\Repository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Implementations\\Repository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Repositories\\Implementations\\Repository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Implementations\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:23:13.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\ConsoleAppPractice\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppPractice\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\ConsoleAppPractice\\Program.cs",
+              "RelativeToolTip": "ConsoleAppPractice\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwDkAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:56:27.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Models\\Library.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Library.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Models\\Library.cs",
+              "RelativeToolTip": "Domain\\Models\\Library.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:59:19.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Repositories\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:18:59.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Helpers\\Helper.cs",
+              "RelativeDocumentMoniker": "Services\\Helpers\\Helper.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Helpers\\Helper.cs",
+              "RelativeToolTip": "Services\\Helpers\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:04:04.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LibraryApp.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\ConsoleAppPractice\\LibraryApp.csproj",
+              "RelativeDocumentMoniker": "ConsoleAppPractice\\LibraryApp.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\ConsoleAppPractice\\LibraryApp.csproj",
+              "RelativeToolTip": "ConsoleAppPractice\\LibraryApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T14:07:34.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LibraryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Repositories\\LibraryRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\LibraryRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Repositories\\LibraryRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\LibraryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:33:56.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T12:58:49.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Services\\LibraryService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\LibraryService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Services\\Services\\LibraryService.cs",
+              "RelativeToolTip": "Services\\Services\\LibraryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:56:48.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Repository\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Repository\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Repository\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:13:05.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Models\\Book.cs",
+              "RelativeToolTip": "Domain\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:01:46.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Console App Practice\\ConsoleAppPractice\\Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:04:36.901Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
